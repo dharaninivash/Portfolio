@@ -51,7 +51,12 @@ const LabEnvironmentPreview: React.FC<{ project: ProjectItem }> = ({ project }) 
           <span>WORLD 3-1 CONCEPT PREVIEW • FITNESS LAB</span>
           <span className="opacity-75">Schematic</span>
         </div>
-        <svg viewBox="0 0 360 110" className="h-28 w-full">
+        <svg
+          viewBox="0 0 360 110"
+          className="h-28 w-full"
+          role="img"
+          aria-label="BURN X Fitness Lab conceptual schematic showing digital workout screen, AI recommendation terminal, and nutrition bars"
+        >
           <rect width="360" height="110" fill="#071e1b" />
           {/* Grid lines */}
           {Array.from({ length: 12 }).map((_, i) => (
@@ -88,7 +93,12 @@ const LabEnvironmentPreview: React.FC<{ project: ProjectItem }> = ({ project }) 
           <span>WORLD 3-2 CONCEPT PREVIEW • SOUND STUDIO</span>
           <span className="opacity-75">Schematic</span>
         </div>
-        <svg viewBox="0 0 360 110" className="h-28 w-full">
+        <svg
+          viewBox="0 0 360 110"
+          className="h-28 w-full"
+          role="img"
+          aria-label="NIRVANA SPACE Sound Studio conceptual schematic showing a floating 10-band equalizer display"
+        >
           <rect width="360" height="110" fill="#160a2b" />
           <rect x="0" y="92" width="360" height="18" fill="#581c87" />
           <rect x="0" y="92" width="360" height="3" fill="#c084fc" />
@@ -127,7 +137,12 @@ const LabEnvironmentPreview: React.FC<{ project: ProjectItem }> = ({ project }) 
         <span>WORLD 3-3 CONCEPT PREVIEW • VISION RESEARCH LAB</span>
         <span className="opacity-75">21-Landmark Schematic</span>
       </div>
-      <svg viewBox="0 0 360 110" className="h-28 w-full">
+      <svg
+        viewBox="0 0 360 110"
+        className="h-28 w-full"
+        role="img"
+        aria-label="SIXTHSENSE Vision Research Lab conceptual schematic showing 21-point hand landmark tracking and gesture mappings"
+      >
         <rect width="360" height="110" fill="#06182c" />
         <rect x="0" y="92" width="360" height="18" fill="#0e7490" />
         <rect x="0" y="92" width="360" height="3" fill="#22d3ee" />
@@ -180,7 +195,7 @@ export const ProjectShowcase: React.FC<ProjectShowcaseProps> = ({ initialProject
     <div className="space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div>
-          <h3 className="font-pixel-ui text-base font-bold text-white">Approved Projects (3 / 3)</h3>
+          <h2 className="font-pixel-ui text-base font-bold text-white">Approved Projects (3 / 3)</h2>
           <p className="text-xs text-slate-400">
             Strictly verified portfolio scope: BURN X, NIRVANA SPACE, and SIXTHSENSE.
           </p>
@@ -227,7 +242,7 @@ export const ProjectShowcase: React.FC<ProjectShowcaseProps> = ({ initialProject
         <div className="flex flex-wrap items-start justify-between gap-3 border-b border-slate-800 pb-4">
           <div>
             <div className="flex flex-wrap items-center gap-2">
-              <h4 className="font-pixel text-base text-amber-300 sm:text-lg">{project.title}</h4>
+              <h3 className="font-pixel text-base text-amber-300 sm:text-lg">{project.title}</h3>
               <span
                 className="rounded border px-2 py-0.5 font-mono-code text-[10px]"
                 style={{
@@ -265,7 +280,7 @@ export const ProjectShowcase: React.FC<ProjectShowcaseProps> = ({ initialProject
               <a
                 href={project.liveDemoUrl}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="pixel-btn pixel-btn-cyan inline-flex items-center gap-1.5 px-3 py-1.5 text-[11px]"
               >
                 <ExternalLink className="h-3.5 w-3.5" /> Live Demo

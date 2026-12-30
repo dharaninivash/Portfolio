@@ -95,21 +95,25 @@ export const MainMenu: React.FC<MainMenuProps> = ({
 
       {/* Center Logo + Actions */}
       <div className="flex w-full max-w-2xl flex-col items-center text-center -mt-4 sm:-mt-8">
-        <div className="menu-reveal mb-2 inline-flex items-center gap-2 rounded-full border border-cyan-300/40 bg-slate-950/65 px-3.5 py-1 backdrop-blur-sm">
-          <span className="font-mono-code text-[11px] font-semibold tracking-wider text-cyan-300">
-            {PERSONAL_PROFILE.fullName.toUpperCase()}
-          </span>
-          <span className="text-slate-500">•</span>
-          <span className="font-mono-code text-[11px] text-amber-200">AI &amp; DATA SCIENCE</span>
-        </div>
+        <header className="flex flex-col items-center">
+          <div className="menu-reveal mb-2 inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-0.5 rounded-full border border-cyan-300/40 bg-slate-950/65 px-3.5 py-1 backdrop-blur-sm">
+            <span className="font-mono-code text-[11px] font-semibold tracking-wider text-cyan-300">
+              {PERSONAL_PROFILE.fullName.toUpperCase()}
+            </span>
+            <span className="text-slate-500" aria-hidden="true">•</span>
+            <span className="font-mono-code text-[11px] text-amber-200">
+              AI &amp; DATA SCIENCE DEVELOPER
+            </span>
+          </div>
 
-        <h1 className="menu-reveal font-pixel pixel-text-shadow text-2xl leading-tight tracking-wide text-amber-300 sm:text-4xl md:text-[2.6rem]">
-          {PERSONAL_PROFILE.gameTitle}
-        </h1>
+          <h1 className="menu-reveal font-pixel pixel-text-shadow text-2xl leading-tight tracking-wide text-amber-300 sm:text-4xl md:text-[2.6rem]">
+            {PERSONAL_PROFILE.gameTitle}
+          </h1>
 
-        <p className="menu-reveal pixel-text-shadow mt-3 font-pixel-ui text-sm text-sky-100 sm:text-base">
-          {PERSONAL_PROFILE.subtitle}
-        </p>
+          <p className="menu-reveal pixel-text-shadow mt-3 font-pixel-ui text-sm text-sky-100 sm:text-base">
+            {PERSONAL_PROFILE.subtitle}
+          </p>
+        </header>
 
         {/* Action Cluster */}
         <div className="menu-reveal pointer-events-auto mt-6 flex w-full max-w-md flex-col gap-2.5 sm:mt-7">

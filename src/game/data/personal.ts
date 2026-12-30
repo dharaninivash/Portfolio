@@ -4,19 +4,19 @@ import type { PersonalProfile } from './types';
  * Single source of truth for Dharani Nivash's personal information and verified links.
  */
 export const PERSONAL_PROFILE: PersonalProfile = {
-  fullName: 'Dharani Nivash',
+  fullName: 'Dharani Nivash A',
   gameTitle: 'THE DEVELOPER ADVENTURE',
   subtitle: 'Every Developer Has a Story.',
-  roles: ['AI & Data Science Engineer', 'AI/ML Enthusiast', 'Software Developer'],
-  headline: 'AI & Data Science Engineer | AI/ML Enthusiast | Software Developer',
+  roles: ['AI & Data Science Developer', 'AI/ML Enthusiast', 'Software Developer'],
+  headline: 'AI & Data Science Developer | AI/ML Enthusiast | Software Developer',
   summary:
-    'Final-year B.Tech student in Artificial Intelligence and Data Science at Saveetha School of Engineering (SIMATS), Chennai (CGPA: 8.53/10), with hands-on experience in machine learning, Python development, and full-stack application development. Research contributor with an IEEE publication, Oracle certifications in Java SE 11 and Database SQL, and practical internship experience in AI-driven application workflows.',
+    'AI & Data Science Developer and final-year B.Tech student in Artificial Intelligence and Data Science at Saveetha School of Engineering (SIMATS), Chennai (CGPA: 8.53/10). Focused on Artificial Intelligence, Machine Learning, Data Science, Software Development, and Research and Innovation, with hands-on experience in Python, computer vision, and full-stack application development. Published IEEE researcher, Oracle-certified in Java SE 11 and Database SQL, and experienced in building AI-driven application workflows.',
   location: 'Chennai, India',
   careerInterests: [
     'Artificial Intelligence & Machine Learning',
     'Data Science & Analytics',
-    'Computer Vision & Human-Computer Interaction',
-    'Full-Stack & Desktop Software Engineering',
+    'Software Development & Engineering',
+    'Research and Innovation in Computer Vision',
   ],
   storyIntro: [
     'In a peaceful digital kingdom, knowledge, intelligence, and creativity once thrived in harmony.',
@@ -31,6 +31,13 @@ export const PERSONAL_PROFILE: PersonalProfile = {
   links: {
     github: 'https://github.com/dharaninivash',
     linkedin: 'https://www.linkedin.com/in/dharani-nivash-95391816a/',
+    ieee: 'https://ieeexplore.ieee.org/document/10987288',
+    // TODO: Add your verified public Instagram URL here (e.g. 'https://www.instagram.com/yourhandle/')
+    // and in index.html's JSON-LD "sameAs" array. Keep null until verified.
+    instagram: null,
+    // TODO: Add your verified public X (Twitter) URL here (e.g. 'https://x.com/yourhandle')
+    // and in index.html's JSON-LD "sameAs" array & twitter:site meta tag. Keep null until verified.
+    twitter: null,
     email: 'dharaninivasha@gmail.com',
     resumePdf: '/assets/resume/dharani-nivash-resume.pdf',
   },

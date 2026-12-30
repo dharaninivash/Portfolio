@@ -16,6 +16,9 @@ import {
   Calendar,
   Gamepad2,
   CheckCircle2,
+  BookOpen,
+  Instagram,
+  Share2,
 } from 'lucide-react';
 import { IEEE_PUBLICATION, PERSONAL_PROFILE } from '../../game/data/personal';
 import { EDUCATION_DATA } from '../../game/data/education';
@@ -137,11 +140,11 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({
         return (
           <div className="space-y-5">
             <div>
-              <h3 className="font-pixel-ui text-base font-bold text-white">About Me</h3>
+              <h2 className="font-pixel-ui text-base font-bold text-white">About Me</h2>
               <p className="mt-2 text-sm leading-relaxed text-slate-300">{PERSONAL_PROFILE.summary}</p>
             </div>
             <div className="rounded border border-slate-700 bg-slate-900/80 p-4">
-              <div className="mb-2.5 font-pixel-ui text-xs text-cyan-300">Career Interests</div>
+              <h3 className="mb-2.5 font-pixel-ui text-xs text-cyan-300">Career Interests</h3>
               <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
                 {PERSONAL_PROFILE.careerInterests.map((item) => (
                   <div key={item} className="flex items-center gap-2 text-sm text-slate-200">
@@ -152,19 +155,20 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({
               </div>
             </div>
             <div className="rounded border border-cyan-500/30 bg-cyan-950/20 p-4">
-              <div className="mb-1.5 font-pixel-ui text-xs text-cyan-300">IEEE Research Publication</div>
+              <h3 className="mb-1.5 font-pixel-ui text-xs text-cyan-300">IEEE Research Publication</h3>
               <p className="text-sm font-medium text-white">{IEEE_PUBLICATION.title}</p>
               <a
                 href={IEEE_PUBLICATION.url}
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label={`Read IEEE Xplore publication: ${IEEE_PUBLICATION.title}`}
                 className="mt-2 inline-flex items-center gap-1.5 font-mono-code text-xs text-cyan-300 hover:underline"
               >
                 {IEEE_PUBLICATION.url}
               </a>
             </div>
             <div className="rounded border border-amber-500/30 bg-amber-950/20 p-4">
-              <div className="mb-2 font-pixel-ui text-xs text-amber-300">The Story Framing</div>
+              <h3 className="mb-2 font-pixel-ui text-xs text-amber-300">The Story Framing</h3>
               <div className="space-y-1.5 text-xs leading-relaxed text-amber-100/90">
                 {PERSONAL_PROFILE.storyIntro.map((line, i) => (
                   <p key={i}>{line}</p>
@@ -177,12 +181,12 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({
       case 'education':
         return (
           <div className="space-y-4">
-            <h3 className="font-pixel-ui text-base font-bold text-white">Education</h3>
+            <h2 className="font-pixel-ui text-base font-bold text-white">Education</h2>
             {EDUCATION_DATA.map((edu) => (
               <div key={edu.id} className="rounded border-2 border-slate-700 bg-slate-900/85 p-5">
                 <div className="flex flex-wrap items-start justify-between gap-2">
                   <div>
-                    <h4 className="text-base font-bold text-amber-300">{edu.degree}</h4>
+                    <h3 className="text-base font-bold text-amber-300">{edu.degree}</h3>
                     <p className="text-sm font-medium text-white">{edu.institution}</p>
                     <p className="text-xs text-slate-400">{edu.university}</p>
                   </div>
@@ -208,11 +212,11 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({
         return (
           <div className="space-y-4">
             <div>
-              <h3 className="font-pixel-ui text-base font-bold text-white">
+              <h2 className="font-pixel-ui text-base font-bold text-white">
                 Technical Skills ({SKILLS_DATA.length})
-              </h3>
+              </h2>
               <p className="text-xs text-slate-400">
-                Substantiated technical foundations mapped to the upcoming Knowledge Kingdom (World 2).
+                Substantiated technical foundations mapped to the Knowledge Kingdom (World 2).
               </p>
             </div>
             <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
@@ -220,7 +224,7 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({
                 const items = SKILLS_DATA.filter((s) => s.category === cat);
                 return (
                   <div key={cat} className="rounded border border-slate-700 bg-slate-900/80 p-4">
-                    <h4 className="mb-3 font-pixel-ui text-xs text-cyan-300">{cat}</h4>
+                    <h3 className="mb-3 font-pixel-ui text-xs text-cyan-300">{cat}</h3>
                     <div className="space-y-2.5">
                       {items.map((skill) => (
                         <div key={skill.id} className="rounded border border-slate-800 bg-slate-950/60 p-2.5">
@@ -247,12 +251,12 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({
       case 'experience':
         return (
           <div className="space-y-4">
-            <h3 className="font-pixel-ui text-base font-bold text-white">Professional Experience</h3>
+            <h2 className="font-pixel-ui text-base font-bold text-white">Professional Experience</h2>
             {EXPERIENCE_DATA.map((exp) => (
               <div key={exp.id} className="rounded border-2 border-slate-700 bg-slate-900/85 p-5">
                 <div className="flex flex-wrap items-start justify-between gap-2">
                   <div>
-                    <h4 className="text-base font-bold text-amber-300">{exp.role}</h4>
+                    <h3 className="text-base font-bold text-amber-300">{exp.role}</h3>
                     <p className="text-sm font-semibold text-white">{exp.company}</p>
                     <p className="text-xs text-cyan-300">{exp.department}</p>
                   </div>
@@ -281,13 +285,13 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({
         return (
           <div className="space-y-4">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <h3 className="font-pixel-ui text-base font-bold text-white">Resume</h3>
+              <h2 className="font-pixel-ui text-base font-bold text-white">Resume</h2>
               {PERSONAL_PROFILE.links.resumePdf && (
                 <div className="flex items-center gap-2">
                   <a
                     href={PERSONAL_PROFILE.links.resumePdf}
                     target="_blank"
-                    rel="noreferrer"
+                    rel="noopener noreferrer"
                     className="pixel-btn pixel-btn-primary inline-flex items-center gap-2 px-4 py-2 text-xs"
                   >
                     <FileText className="h-3.5 w-3.5" /> Open / Download PDF
@@ -299,7 +303,7 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({
               <div className="overflow-hidden rounded border-2 border-amber-400/50 bg-slate-900">
                 <iframe
                   src={`${PERSONAL_PROFILE.links.resumePdf}#view=FitH`}
-                  title="Dharani Nivash Resume PDF"
+                  title="Dharani Nivash A Resume PDF"
                   className="h-[68vh] w-full bg-white"
                 />
               </div>
@@ -316,11 +320,11 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/85 p-2 sm:p-5 backdrop-blur-sm">
       <div className="pixel-panel flex h-[94vh] w-full max-w-6xl flex-col overflow-hidden">
         {/* Header */}
-        <div className="flex flex-wrap items-center justify-between gap-3 border-b-2 border-slate-700 bg-slate-900 px-4 py-3 sm:px-5">
+        <header className="flex flex-wrap items-center justify-between gap-3 border-b-2 border-slate-700 bg-slate-900 px-4 py-3 sm:px-5">
           <div>
-            <h2 className="font-pixel text-xs text-amber-300 sm:text-sm">
+            <p className="font-pixel text-xs text-amber-300 sm:text-sm">
               {PERSONAL_PROFILE.fullName.toUpperCase()} — PORTFOLIO
-            </h2>
+            </p>
             <p className="text-[11px] text-slate-400">
               Portfolio Mode • Synchronized with Game Data
             </p>
@@ -342,7 +346,7 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({
               <X className="h-4 w-4" />
             </button>
           </div>
-        </div>
+        </header>
 
         {/* Body */}
         <div className="flex min-h-0 flex-1 flex-col md:flex-row">
@@ -380,33 +384,75 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({
 
 const ContactSection: React.FC = () => {
   const recipient = PERSONAL_PROFILE.links.email ?? '';
+  const items = [
+    {
+      label: 'GitHub',
+      ariaLabel: 'Visit Dharani Nivash A on GitHub',
+      icon: <Github className="h-5 w-5 text-white" aria-hidden="true" />,
+      value: PERSONAL_PROFILE.links.github,
+      display: 'github.com/dharaninivash',
+      external: true,
+    },
+    {
+      label: 'LinkedIn',
+      ariaLabel: 'Visit Dharani Nivash A on LinkedIn',
+      icon: <Linkedin className="h-5 w-5 text-sky-400" aria-hidden="true" />,
+      value: PERSONAL_PROFILE.links.linkedin,
+      display: 'Dharani Nivash A',
+      external: true,
+    },
+    {
+      label: 'IEEE Xplore',
+      ariaLabel: 'Read IEEE Xplore publication by Dharani Nivash A',
+      icon: <BookOpen className="h-5 w-5 text-cyan-300" aria-hidden="true" />,
+      value: PERSONAL_PROFILE.links.ieee,
+      display: 'IEEE Publication',
+      external: true,
+    },
+    {
+      label: 'Instagram',
+      ariaLabel: 'Visit Dharani Nivash A on Instagram',
+      icon: <Instagram className="h-5 w-5 text-pink-400" aria-hidden="true" />,
+      value: PERSONAL_PROFILE.links.instagram,
+      display: 'Instagram',
+      external: true,
+    },
+    {
+      label: 'X (Twitter)',
+      ariaLabel: 'Visit Dharani Nivash A on X (Twitter)',
+      icon: <Share2 className="h-5 w-5 text-slate-200" aria-hidden="true" />,
+      value: PERSONAL_PROFILE.links.twitter,
+      display: 'X (Twitter)',
+      external: true,
+    },
+    {
+      label: 'Email',
+      ariaLabel: `Send email to ${recipient}`,
+      icon: <Mail className="h-5 w-5 text-amber-300" aria-hidden="true" />,
+      value: recipient ? `mailto:${recipient}` : null,
+      display: recipient,
+      external: false,
+    },
+  ].filter((item) => Boolean(item.value));
 
   return (
     <div className="space-y-4">
-      <h3 className="font-pixel-ui text-base font-bold text-white">Contact &amp; Profiles</h3>
+      <h2 className="font-pixel-ui text-base font-bold text-white">Contact &amp; Profiles</h2>
 
-      <div className="grid grid-cols-1 gap-3 lg:grid-cols-3">
-        {[
-          { label: 'GitHub', icon: <Github className="h-5 w-5 text-white" />, value: PERSONAL_PROFILE.links.github, display: 'github.com/dharaninivash' },
-          { label: 'LinkedIn', icon: <Linkedin className="h-5 w-5 text-sky-400" />, value: PERSONAL_PROFILE.links.linkedin, display: 'Dharani Nivash' },
-          {
-            label: 'Email',
-            icon: <Mail className="h-5 w-5 text-amber-300" />,
-            value: recipient ? `mailto:${recipient}` : null,
-            display: recipient,
-          },
-        ].map((item) => (
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        {items.map((item) => (
           <div key={item.label} className="rounded border border-slate-700 bg-slate-900/85 p-4 text-center">
             <div className="mx-auto flex h-10 w-10 items-center justify-center rounded border border-slate-700 bg-slate-950">
               {item.icon}
             </div>
-            <div className="mt-2 font-pixel-ui text-xs text-white">{item.label}</div>
+            <h3 className="mt-2 font-pixel-ui text-xs text-white">{item.label}</h3>
             {item.value && (
               <a
                 href={item.value}
-                target={item.label === 'Email' ? undefined : '_blank'}
-                rel="noreferrer"
-                className="mt-2 inline-flex items-center justify-center whitespace-nowrap text-[11px] text-cyan-300 hover:underline"
+                target={item.external ? '_blank' : undefined}
+                rel={item.external ? 'noopener noreferrer' : undefined}
+                aria-label={item.ariaLabel}
+                className="mt-2 inline-flex items-center justify-center break-all text-[11px] text-cyan-300 hover:underline sm:whitespace-nowrap"
               >
                 {item.display}
               </a>

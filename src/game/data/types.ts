@@ -16,6 +16,10 @@ export interface PersonalProfile {
   links: {
     github: string | null;
     linkedin: string | null;
+    ieee: string | null;
+    /** Optional placeholder slots — keep null until verified public URLs are provided. */
+    instagram: string | null;
+    twitter: string | null;
     email: string | null;
     resumePdf: string | null;
   };

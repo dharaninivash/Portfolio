@@ -9,9 +9,9 @@ export const CertificateGallery: React.FC = () => {
   return (
     <div className="space-y-4">
       <div>
-        <h3 className="font-pixel-ui text-base font-bold text-white">
+        <h2 className="font-pixel-ui text-base font-bold text-white">
           Verified Oracle Certifications (2 / 2)
-        </h3>
+        </h2>
         <p className="text-xs text-slate-400">
           Displayed directly from the original uploaded Oracle University PDF files. Nothing altered or regenerated.
         </p>
@@ -33,7 +33,7 @@ export const CertificateGallery: React.FC = () => {
                   <span className="font-mono-code text-[10px] font-semibold uppercase tracking-wider text-amber-300">
                     Oracle Certified {cert.badgeTier}
                   </span>
-                  <h4 className="text-sm font-bold leading-snug text-white">{cert.title}</h4>
+                  <h3 className="text-sm font-bold leading-snug text-white">{cert.title}</h3>
                 </div>
               </div>
             </div>
@@ -106,7 +106,7 @@ export const CertificateGallery: React.FC = () => {
                 <a
                   href={viewerCert.pdfPath}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="pixel-btn pixel-btn-cyan inline-flex items-center gap-1.5 px-3 py-1.5 text-[11px]"
                 >
                   <ExternalLink className="h-3.5 w-3.5" /> Open Original PDF

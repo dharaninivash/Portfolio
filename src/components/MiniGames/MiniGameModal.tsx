@@ -105,7 +105,7 @@ export const MiniGameModal: React.FC<MiniGameModalProps> = ({
               <a
                 href={cert.pdfPath}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="pixel-btn pixel-btn-cyan inline-flex items-center gap-1.5 px-3 py-1.5 text-[11px]"
               >
                 <ExternalLink className="h-3.5 w-3.5" /> Open Original PDF
@@ -325,7 +325,7 @@ const DeveloperRevealModal: React.FC<{
                 key={item.label}
                 href={item.href}
                 target={item.label === 'Email' ? undefined : '_blank'}
-                rel="noreferrer"
+                rel={item.label === 'Email' ? undefined : 'noopener noreferrer'}
                 className="pixel-btn pixel-btn-secondary inline-flex items-center justify-center gap-1.5 py-2"
               >
                 {item.icon} {item.label}
