@@ -1,0 +1,177 @@
+import type { ProjectItem } from './types';
+
+/**
+ * EXACTLY THREE approved projects, aligned with the uploaded resume PDF.
+ */
+export const PROJECTS_DATA: ProjectItem[] = [
+  {
+    id: 'burn-x',
+    title: 'BURN X',
+    category: 'AI-powered full-stack fitness web and mobile platform',
+    platform: 'Web & Mobile Application',
+    environmentName: 'BURN X Cyber Fitness Gym',
+    environmentTheme: 'fitness-lab',
+    accentColor: '#10b981',
+    developmentStatus: 'Full-Stack Fitness Platform',
+    description:
+      'Full-stack AI-powered fitness platform providing personalized workout and nutrition recommendations, fitness tracking, and trainer consultation. Integrated Google OAuth authentication, real-time video consultations, and online payment functionality.',
+    techStack: [
+      {
+        group: 'Frontend & Hosting',
+        statusLabel: 'Verified Stack',
+        items: ['React.js', 'JavaScript', 'Vercel'],
+      },
+      {
+        group: 'Backend & Database',
+        statusLabel: 'Verified Stack',
+        items: ['Supabase', 'PostgreSQL'],
+      },
+      {
+        group: 'Auth, Video & Payments',
+        statusLabel: 'Integrations',
+        items: ['Google OAuth', 'LiveKit', 'Razorpay'],
+      },
+    ],
+    architectureModules: [
+      'React.js web client & personalized dashboards',
+      'Google OAuth authentication & user profiles',
+      'Supabase + PostgreSQL relational data layer',
+      'LiveKit real-time video trainer consultations',
+      'Razorpay online payment integration',
+    ],
+    features: [
+      { name: 'User registration & Google OAuth authentication', status: 'implemented' },
+      { name: 'Personalized user profiles & dashboards', status: 'implemented' },
+      { name: 'Workout planning & nutrition recommendations', status: 'implemented' },
+      { name: 'Calorie, macro & water intake tracking', status: 'implemented' },
+      { name: 'Fitness progress monitoring & history', status: 'implemented' },
+      { name: 'Real-time video trainer consultation (LiveKit)', status: 'implemented' },
+      { name: 'Online payment integration (Razorpay)', status: 'implemented' },
+    ],
+    interactivePuzzle: {
+      title: 'Workout & Nutrition Pairing Console',
+      npcName: 'Dr. Vitalis',
+      npcRole: 'Fitness Scientist',
+      prompt: 'Pair balanced workout blocks with hydration and nutrition goals inside the BURN X Cyber Gym.',
+      completedSummary: 'Interactive gym puzzle playable in World 3A!',
+    },
+    githubUrl: 'https://github.com/dharaninivash',
+    liveDemoUrl: null,
+    screenshotPaths: [],
+  },
+  {
+    id: 'nirvana-space',
+    title: 'NIRVANA SPACE',
+    category: 'Windows 11 desktop Bluetooth audio control & AI EQ application',
+    platform: 'Windows 11 Desktop (Nirvana Control)',
+    environmentName: 'NIRVANA SPACE Audio Dungeon',
+    environmentTheme: 'sound-studio',
+    accentColor: '#a855f7',
+    developmentStatus: 'Windows 11 Desktop Application',
+    description:
+      'Windows 11 desktop application developed for Bluetooth device monitoring, personalized audio customization, and AI-powered EQ recommendations. Integrates BLE communication, Airoha RACE protocol, machine learning-based audio personalization, and system-wide equalization.',
+    techStack: [
+      {
+        group: 'Desktop UI & Tooling',
+        statusLabel: 'Verified Stack',
+        items: ['Python', 'PySide6', 'SQLite', 'Git', 'Pytest'],
+      },
+      {
+        group: 'Bluetooth & Audio',
+        statusLabel: 'Verified Stack',
+        items: ['Bleak', 'WinRT', 'Airoha RACE', 'Equalizer APO'],
+      },
+      {
+        group: 'AI Audio Personalization',
+        statusLabel: 'Verified Stack',
+        items: ['Scikit-learn', 'PyTorch', 'Librosa', 'NumPy', 'Pandas'],
+      },
+    ],
+    architectureModules: [
+      'BLE & WinRT device discovery and monitoring',
+      'Airoha RACE protocol communication module',
+      'Audio feature extraction (Librosa, NumPy, Pandas)',
+      'ML-based EQ recommendation engine (Scikit-learn, PyTorch)',
+      'System-wide equalization via Equalizer APO',
+      'PySide6 Sound Studio UI & SQLite persistence',
+    ],
+    features: [
+      { name: 'Bluetooth device detection & live monitoring', status: 'implemented' },
+      { name: 'BLE & WinRT communication', status: 'implemented' },
+      { name: 'Airoha RACE protocol integration', status: 'implemented' },
+      { name: 'AI-powered EQ recommendations', status: 'implemented' },
+      { name: 'System-wide audio equalization (Equalizer APO)', status: 'windows-audio' },
+      { name: 'Five-band and ten-band equalizer configuration', status: 'windows-audio' },
+      { name: 'Custom sound & device profile management', status: 'implemented' },
+      { name: 'Sound Studio PySide6 desktop interface', status: 'implemented' },
+      { name: 'SQLite profile storage & Pytest test suite', status: 'implemented' },
+    ],
+    interactivePuzzle: {
+      title: 'Sound Studio 5-Band EQ Matcher',
+      npcName: 'Kora Pulse',
+      npcRole: 'Audio Engineer',
+      prompt: 'Align the 5 Equalizer frequency bands inside the NIRVANA SPACE Audio Dungeon.',
+      completedSummary: 'Interactive EQ puzzle playable in World 3B!',
+    },
+    githubUrl: 'https://github.com/dharaninivash',
+    liveDemoUrl: null,
+    screenshotPaths: [],
+  },
+  {
+    id: 'sixthsense',
+    title: 'SIXTHSENSE',
+    category: 'Gesture-based PC control system using computer vision',
+    platform: 'Windows Desktop (Webcam + Hand Landmark Tracking)',
+    environmentName: 'SIXTHSENSE Vision Matrix',
+    environmentTheme: 'vision-lab',
+    accentColor: '#06b6d4',
+    developmentStatus: 'Computer Vision Desktop Application',
+    description:
+      'SIXTHSENSE is a gesture-based desktop control project that explores touchless human-computer interaction. It uses a webcam, computer vision and hand landmark tracking to translate physical hand gestures into computer mouse and keyboard actions — enabling natural interaction with a PC without depending entirely on a physical mouse or keyboard.',
+    techStack: [
+      {
+        group: 'Core & Computer Vision',
+        statusLabel: 'Verified Stack',
+        items: ['Python', 'OpenCV', 'MediaPipe', 'NumPy'],
+      },
+      {
+        group: 'UI & OS Automation',
+        statusLabel: 'Verified Stack',
+        items: ['PySide6', 'Windows APIs'],
+      },
+    ],
+    architectureModules: [
+      'Webcam capture & frame processing pipeline',
+      'Hand detection & 21-point landmark extraction',
+      'Gesture recognition & configurable action mapping',
+      'Windows mouse & keyboard execution',
+      'PySide6 dashboard, calibration & live preview',
+    ],
+    gestureMappings: [
+      { gesture: 'Open palm', action: 'Activate or pause gesture control', configurable: true },
+      { gesture: 'Index finger', action: 'Move cursor', configurable: true },
+      { gesture: 'Thumb + index pinch', action: 'Left click', configurable: true },
+      { gesture: 'Two-finger gesture', action: 'Right click', configurable: true },
+      { gesture: 'Fist', action: 'Scroll or navigation gesture', configurable: true },
+      { gesture: 'Thumbs-up', action: 'Volume control', configurable: true },
+    ],
+    features: [
+      { name: 'Real-time webcam input & live camera preview', status: 'implemented' },
+      { name: '21-point hand landmark tracking (MediaPipe)', status: 'implemented' },
+      { name: 'Cursor movement, left-click & right-click control', status: 'implemented' },
+      { name: 'Scrolling, media & keyboard interactions', status: 'implemented' },
+      { name: 'Configurable gesture mappings & calibration', status: 'implemented' },
+      { name: 'Custom gesture profiles & tracking visualization', status: 'implemented' },
+    ],
+    interactivePuzzle: {
+      title: 'Hand Gesture Mapping Terminal',
+      npcName: 'Dr. Iris',
+      npcRole: 'AI Researcher',
+      prompt: 'Match each hand gesture symbol to its desktop action inside the SIXTHSENSE Vision Matrix.',
+      completedSummary: 'Interactive gesture puzzle playable in World 3C!',
+    },
+    githubUrl: 'https://github.com/dharaninivash',
+    liveDemoUrl: null,
+    screenshotPaths: [],
+  },
+];
